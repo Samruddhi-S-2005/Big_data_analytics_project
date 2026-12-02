@@ -1,0 +1,39 @@
+{
+  "best_model_name": "Random Forest Regressor",
+  "algorithm": "RandomForestRegressor",
+  "feature_names": [
+    "station_encoded",
+    "hour",
+    "day_of_week",
+    "month",
+    "is_weekend",
+    "is_peak_commute",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "lag_1h_demand",
+    "lag_24h_demand",
+    "rolling_mean_24h"
+  ],
+  "target": "total_energy_kwh",
+  "mae": 19.7633,
+  "mse": 872.1803,
+  "rmse": 29.5327,
+  "r2": 0.4611,
+  "feature_importances": {
+    "station_encoded": 0.0146,
+    "hour": 0.0317,
+    "day_of_week": 0.0143,
+    "month": 0.0176,
+    "is_weekend": 0.0021,
+    "is_peak_commute": 0.0737,
+    "hour_sin": 0.0252,
+    "hour_cos": 0.0715,
+    "dow_sin": 0.0172,
+    "dow_cos": 0.0107,
+    "lag_1h_demand": 0.1057,
+    "lag_24h_demand": 0.1086,
+    "rolling_mean_24h": 0.5071
+  }
+}

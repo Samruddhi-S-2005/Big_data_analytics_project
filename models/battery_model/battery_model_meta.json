@@ -1,0 +1,28 @@
+{
+  "best_model_name": "Linear Regression (Baseline)",
+  "algorithm": "LinearRegression",
+  "feature_names": [
+    "cycle_number",
+    "voltage_measured",
+    "current_measured",
+    "temperature_measured",
+    "discharge_duration",
+    "energy_estimate_wh",
+    "thermal_stress_factor"
+  ],
+  "target": "soh",
+  "mae": 0.5092,
+  "mse": 0.3889,
+  "rmse": 0.6236,
+  "r2": 0.9794,
+  "feature_importances": {
+    "cycle_number": 0.7689,
+    "voltage_measured": 0.4236,
+    "current_measured": 0.4985,
+    "temperature_measured": 1.1635,
+    "discharge_duration": 5.4232,
+    "energy_estimate_wh": 1.5479,
+    "thermal_stress_factor": 1.5372
+  },
+  "split_strategy": "chronological"
+}
